@@ -1,0 +1,5 @@
+precio = [50, 75, 46, 22, 80, 65, 8]
+
+numeros = sorted(precio)
+
+print(numeros)
